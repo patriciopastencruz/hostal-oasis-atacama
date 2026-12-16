@@ -593,3 +593,19 @@ body.reserva-open { overflow: hidden; }
   .reserva-modal { padding: 0; }
   .reserva-panel { max-height: 100%; border-radius: 0; }
 }
+
+/* Celular: tarjetas de piezas compactas, 2 por fila (son muchas piezas) */
+@media (max-width: 640px) {
+  .rooms-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .room-card:hover { transform: none; }
+  .room-card-img { aspect-ratio: 4 / 3; }
+  .room-card-img:hover img { transform: none; }
+  .room-photo-count { display: none; }
+  .room-price { bottom: 8px; right: 8px; font-size: .72rem; padding: 4px 9px; }
+  .room-price small { display: none; }
+  .room-card-body { padding: 12px; }
+  .room-card-body h3 { font-size: .95rem; line-height: 1.25; margin-bottom: 8px; }
+  .room-card-body p { display: none; }
+  .room-rates { flex-direction: column; gap: 2px; font-size: .76rem; margin: 0 0 10px; }
+  .room-card-body .btn { padding: 9px 6px; font-size: .8rem; }
+}
