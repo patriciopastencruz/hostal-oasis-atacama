@@ -609,3 +609,17 @@ body.reserva-open { overflow: hidden; }
   .room-rates { flex-direction: column; gap: 2px; font-size: .76rem; margin: 0 0 10px; }
   .room-card-body .btn { padding: 9px 6px; font-size: .8rem; }
 }
+
+/* Volver a la página central de Hostales Oasis */
+.hub-back {
+  display: block;
+  background: var(--color-bg-alt);
+  color: var(--color-accent-dark);
+  text-align: center;
+  font-size: .82rem;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-bottom: 1px solid rgba(36, 28, 22, .08);
+}
+.hub-back:hover { background: #eadfce; }
+.footer-hostales { color: var(--color-accent); font-weight: 600; text-decoration: underline; }
