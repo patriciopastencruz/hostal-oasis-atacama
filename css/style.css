@@ -365,28 +365,26 @@ h1, h2, h3 {
 .amenity h3 { font-size: 1.05rem; }
 .amenity p { color: var(--color-text-light); font-size: .9rem; margin: 0; }
 
-/* ===== Testimonials ===== */
-.testimonials-grid {
+/* ===== Por qué alojarte ===== */
+.why-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(3, 1fr);
 }
-.testimonial-card {
-  background: var(--color-white);
-  border-radius: var(--radius);
-  padding: 28px;
-  box-shadow: var(--shadow);
+.why-item { text-align: center; padding: 6px 28px; }
+.why-item + .why-item { border-left: 1px solid #d9c9b4; }
+.why-icon {
+  width: 56px; height: 56px;
+  border-radius: 50%;
+  background: var(--color-accent);
+  color: var(--color-white);
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 14px;
 }
-.testimonial-placeholder {
-  border: 1px dashed #cbb99f;
-  background: #fffdf9;
-}
-.testimonial-placeholder em { color: var(--color-text-light); font-size: .82rem; }
-.stars { color: #e0a72e; letter-spacing: 2px; margin: 0 0 .5em; }
-.testimonial-author {
-  font-weight: 600;
-  margin-top: 14px;
-  color: var(--color-dark);
+.why-item h3 { font-size: 1.1rem; margin-bottom: 6px; }
+.why-item p { margin: 0; font-size: .93rem; color: var(--color-text-light); }
+@media (max-width: 700px) {
+  .why-grid { grid-template-columns: 1fr; }
+  .why-item + .why-item { border-left: 0; border-top: 1px solid #d9c9b4; margin-top: 18px; padding-top: 24px; }
 }
 
 /* ===== CTA banner ===== */
