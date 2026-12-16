@@ -552,3 +552,44 @@ h1, h2, h3 {
 .booking-note { margin: 20px 0 0; text-align: center; font-size: .8rem; color: var(--color-text-light); }
 .booking-note a { color: var(--color-accent); font-weight: 600; }
 .booking-note a:hover { color: var(--color-accent-dark); }
+
+/* ===== Ventana de reserva (formulario del ERP embebido) ===== */
+.reserva-modal {
+  position: fixed; inset: 0; z-index: 2000;
+  display: none; align-items: center; justify-content: center;
+  background: rgba(36, 28, 22, .72);
+  padding: 20px;
+}
+.reserva-modal.active { display: flex; }
+body.reserva-open { overflow: hidden; }
+.reserva-panel {
+  position: relative;
+  width: 100%; max-width: 720px; height: 100%; max-height: 92vh;
+  background: var(--color-white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex; flex-direction: column;
+}
+.reserva-bar {
+  display: flex; align-items: center; gap: 12px;
+  padding: 10px 14px;
+  background: var(--color-dark); color: var(--color-white);
+  font-weight: 600; font-size: .95rem;
+}
+.reserva-bar span { flex: 1; }
+.reserva-external { color: #e8d5bf; font-size: .8rem; font-weight: 400; }
+.reserva-external:hover { color: var(--color-white); }
+.reserva-close {
+  background: none; border: 0; color: var(--color-white);
+  font-size: 1.8rem; line-height: 1; cursor: pointer; padding: 0 4px;
+}
+.reserva-frame { flex: 1; width: 100%; border: 0; background: var(--color-bg); }
+.reserva-loading {
+  position: absolute; top: 56px; left: 0; right: 0;
+  text-align: center; padding: 30px; color: var(--color-text-light); pointer-events: none;
+}
+.reserva-loading[hidden] { display: none; }
+@media (max-width: 640px) {
+  .reserva-modal { padding: 0; }
+  .reserva-panel { max-height: 100%; border-radius: 0; }
+}
